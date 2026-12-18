@@ -1,0 +1,21 @@
+.tools/
+.runtime/
+bin/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.sqlite*
+*.log
+*.pem
+*.key
+settings.json
+/docs/*.png
+!/docs/taskforge.png
+/Open V2.cmd
+/WFH V2 Logs.cmd
+/work/
+/workspaces/
+/checkouts/

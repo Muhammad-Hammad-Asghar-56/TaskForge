@@ -1,0 +1,10 @@
+{
+  "SLACK_ENABLED": "false",
+  "SLACK_APP_TOKEN": "",
+  "SLACK_BOT_TOKEN": "",
+  "SLACK_TEAM": "",
+  "SLACK_USER": "",
+  "SLACK_DM": "",
+  "MAX_PARALLEL": "2",
+  "MODEL": ""
+}
